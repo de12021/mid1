@@ -1,0 +1,19 @@
+.products-page {
+  padding: 40px;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.products-page__title {
+  margin-bottom: 20px;
+  text-align: center;
+}
+
+.products-page__input {
+  width: 100%;
+  padding: 10px;
+  margin-bottom: 30px;
+  border-radius: 8px;
+  border: 3px solid #ddb3ee;
+  font-size: 16px;
+}
